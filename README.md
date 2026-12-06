@@ -1,4 +1,7 @@
 # RChainWallet
+
+> **Legacy:** this is a legacy app for the original Scala RChain node. It is not currently being developed by [rhovision](https://github.com/rhovision-org). Issues and pull requests here are not actively reviewed.
+
 ## build
 ```
 npm install
